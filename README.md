@@ -111,3 +111,13 @@ python is better because we can use it in many thing like AI ML and future of we
 syntax is very important because it helps us to write the code in a order or structure ..
 
 ## added new slicing files and demo file
+
+##
+
+## list vs tuple
+
+list is mutable and tuple is not mutable
+list is in ()
+tuple is in []
+tuple is not mutable but we can change items but assinging a new tuple
+slicing method is same for both so far so no changes
