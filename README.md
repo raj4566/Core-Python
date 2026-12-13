@@ -121,3 +121,6 @@ list is in ()
 tuple is in []
 tuple is not mutable but we can change items but assinging a new tuple
 slicing method is same for both so far so no changes
+
+
+## new topic should me written here 
