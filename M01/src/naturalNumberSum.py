@@ -1,8 +1,8 @@
-N = int(input())
-total_sum = 0
-i = 1
-while i in range (1, N+1):
-    total_sum+=i
-    i +=1
-
-print(f"The sum of the natural numbers up to {N} is {total_sum}.")
+num= int(input("Enter a number: "))
+largest = 0
+while num > 0:
+    digit = num % 10
+    if digit > largest:
+        largest = digit
+    num = num // 10
+print(f"The largest digit is {largest}.")
